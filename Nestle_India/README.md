@@ -4,6 +4,8 @@ An Excel model that links Nestlé India's income statement, balance sheet and ca
 
 **File:** [Nestle_India_Three_Statement_Model.xlsx](Nestle_India_Three_Statement_Model.xlsx)
 
+**Write-up:** [Nestle_India_Story_Behind_the_Numbers.pdf](Nestle_India_Story_Behind_the_Numbers.pdf) explains what drove the past results, what supports each assumption and what could be wrong.
+
 ## Results (₹ crore)
 
 | Year ending March | 2026 (actual) | 2027 | 2029 | 2031 |
